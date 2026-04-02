@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
+
+title: Alephant SaaS API
+default-language: typescript
+
+colors:
+  accent-primary:
+    light: "#047857"
+    dark: "#34d399"
+
+navigation:
+  - section: Overview
+    contents:
+      - page: Welcome
+        path: ./pages/welcome.md
+  - api: API Reference
+
+instances:
+  - url: alephant-ai.docs.buildwithfern.com
